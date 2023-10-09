@@ -1,5 +1,7 @@
 In der IDE (integrierten Entwicklungsumgebung) hat die Lehrkraft nun alle Möglichkeiten, eine Aufgabe zu erstellen.
 
+[[https://github.com/PhiTux/schoco/blob/main/readme/IDE.png]]
+
 ## Dateibereich
 
 Der Dateibereich ist links oben. Hier werden alle Dateien angezeigt, die zu einem Projekt gehören. Die Dateien können hier auch umbenannt oder gelöscht werden. Über den Menüpunkt "Projekt" können auch neue Dateien erstellt werden.
