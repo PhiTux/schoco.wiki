@@ -2,6 +2,7 @@
 
 In "Home" sieht man als Lehrkraft direkt, wie viele Schüler bereits mit der Bearbeitung der Aufgabe begonnen haben. Ebenso sieht man das durchschnittliche Testresultat ebenjener Schüler.
 
+[[https://github.com/PhiTux/schoco/blob/main/readme/home_assignment_teacher.png]]
 
 ## Zufügen einer Lösung 
 
@@ -13,6 +14,8 @@ Interessant wird es nun beim Klick auf "Details zeigen".
 ## Übersicht einer Aufgabe
 
 In der Ansicht aller Resultate einer Aufgabe kann man als Lehrkraft mit einem Blick viele Details sehen.
+
+[[https://github.com/PhiTux/schoco/blob/main/readme/assignment_teacher.png]]
 
 Zunächst sieht man, dass man die Lösung einiger Schüler "Öffnen" kann. Dies ist nur bei denjenigen möglich, die bereits mit der Bearbeitung begonnen haben. 
 
