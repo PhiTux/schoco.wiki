@@ -13,6 +13,7 @@ Klicke auf den entsprechenden Knopf oben.
 
 Darunter siehst du eine Vorschau, wie das Kurslogo aussehen wird.
 
+[[https://github.com/PhiTux/schoco/blob/main/readme/usermanagement_course.jpg]]
 
 ## Benutzer anlegen
 Klicke auf den entsprechenden Knopf oben.
@@ -20,12 +21,16 @@ Klicke auf den entsprechenden Knopf oben.
 2. Nur wenn der Name und der Benutzername sowie ein Passwort eingetragen wurden, wird die jeweilige Zeile überhaupt für die Registrierung berücksichtigt. 
 3. Optional kann abschließend noch ein Kurs ausgewählt werden, dem die neuen Benutzer direkt nach der Erstellung automatisch zugeordnet werden sollen.
 
+[[https://github.com/PhiTux/schoco/blob/main/readme/usermanagement_students.jpg]]
+
 Die Erstellung kann bei größerer Schüleranzahl einige Sekunden dauern. Anschließend wird rückgemeldet, ob die Erstellung erfolgreich war oder bei welchen Schülern Fehler aufgetreten sind. Deren Daten (insb. Benutzername) sollten dann nochmals überprüft werden und anschließend kann man erneut versuchen, sie anzulegen.
 
 ## Benutzer bearbeiten
 Bei **jedem** bereits existierenden Benutzer können in der Tabellenansicht der Name, der Benutzername und das Passwort geändert werden. Außerdem kann jeder Benutzer gelöscht werden (die Löschung ist immer dauerhaft und beinhaltet die Löschung aller privaten Daten / Projekte).
 **Schüler** können außerdem jederzeit einem Kurs zugewiesen oder aus einem Kurs entfernt werden.
 Lehrer können keinem Kurs zugewiesen werden - deren Zuordnung zu einem Kurs ergibt sich automatisch aus der Zuoordnung ihrer Aufgabe an einen bestimmten Kurs.
+
+[[https://github.com/PhiTux/schoco/blob/main/readme/usermanagement_end.jpg]]
 
 ## Kurse bearbeiten
 Kurse können jederzeit umbenannt oder gelöscht werden. Sie werden oben in der Benutzerverwaltung angezeigt.
