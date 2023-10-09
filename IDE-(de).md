@@ -35,4 +35,4 @@ Wenn die Aufgabe erfolgreich erstellt wurde, dann ist sie anschließend in "Home
 
 Um die IDE zu verlassen klickt man rechts oben und wird anschließend zu "Home" umgeleitet.
 
-Als nächstes wechseln wir in die [[Perspektive eines Schülers|Sichtweise-eines-Schülers-(de)]]
+Als nächstes wechseln wir in die [[Sichtweise eines Schülers|Sichtweise-eines-Schülers-(de)]]
