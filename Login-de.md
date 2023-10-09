@@ -4,7 +4,11 @@ Außerdem als wichtiges Vorwort: Nahezu jeder Knopf der potenziell gefährliche 
 
 1. Ganz zu Beginn kann man sich auf der Login Seite natürlich mangels Benutzerkonten noch nicht einloggen. Daher muss zunächst ein Lehreraccount erstellt werden. Lehreraccounts können nur über die Loginseite erstellt werden und benötigen immer einen zusätzlichen Lehrerschlüssel, der im Backend vom Administrator festgelegt wird.
 
-2. Anschließend kannst du dich mit dem neu erstellten Lehreraccount einloggen. Du siehst dann eine leere 'Home' Seite. Nun wäre es verlockend, direkt mit dem sichtbaren Knopf ein neues (erstes) Java-Projekt anzulegen. Ich empfehle aber, **mit der Benutzerverwaltung** in der oberen Navigationsleiste zu beginnen.
+2. Anschließend kannst du dich mit dem neu erstellten Lehreraccount einloggen. Du siehst dann eine leere 'Home' Seite. 
 
--> Weiter mit der [[Benutzerverwaltung|user-management-de]]
+Nach dem Login kann jeder Nutzer immer rechts oben sein Passwort ändern und sich ausloggen.
+
+Nun wäre es verlockend, direkt mit dem sichtbaren Knopf ein neues (erstes) Java-Projekt anzulegen. Ich empfehle aber, **mit der Benutzerverwaltung** in der oberen Navigationsleiste zu beginnen.
+
+-> Weiter mit der [[Benutzerverwaltung|Benutzerverwaltung-(de)]]
 
