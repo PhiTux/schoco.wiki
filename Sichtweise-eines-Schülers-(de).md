@@ -14,4 +14,4 @@ Schüler können beliebig oft Kompilieren, Ausführen und Testen. Bei jedem Klic
 
 Es gibt keinen Knopf, um die Aufgabe explizit abzugeben oder einzureichen. Lehrkräfte können jederzeit den jeweils aktuellsten Stand der Schülerlösung einsehen. Ebenso sehen Lehrkräfte immer das **neueste Resultat der Tests**. Das Drücken des Test-Knopfs kann insofern als Abgabe interpretiert werden. Schüler sollten dazu angehalten werden, die Tests unbedingt zu nutzen!
 
-Nun gehen wir zurück in die Ansicht als Lehrkraft zur [[Kontolle der Aufgaben|assignment-control-de]]
+Nun gehen wir zurück in die Ansicht als Lehrkraft zur [[Kontolle der Aufgaben|Aufgaben-Kontrolle-(de)]]
