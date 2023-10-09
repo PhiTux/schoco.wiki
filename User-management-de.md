@@ -2,7 +2,7 @@ Nur Lehrer können die Benutzerverwaltung aufrufen.
 
 Beim Öffnen der Seite muss man das individuelle Lehrer-Accountpasswort nochmals bestätigen.
 
-Zur sinnvollen Nutzung von Schoco müssen sowohl **Kurse** als auch **Benutzer** angelegt werden. Benutzer können entweder Lehrer sein (genau dann, wenn sie über die Login-Seite mithilfe des Lehrerkennworts registriert haben) oder Schüler (genau dann, wenn sie von einer Lehrkraft in der Benutzerverwaltung angelegt wurden). 
+Zur sinnvollen Nutzung von Schoco müssen sowohl **Kurse** als auch **Benutzer** angelegt werden. Benutzer können entweder Lehrer sein (genau dann, wenn sie über die Login-Seite mithilfe des Lehrerkennworts registriert wurden) oder Schüler (genau dann, wenn sie von einer Lehrkraft in der Benutzerverwaltung angelegt wurden). 
 
 Es empfiehlt sich, für die weiteren Schritte mit den Kursen zu beginnen. 
 
@@ -23,6 +23,17 @@ Klicke auf den entsprechenden Knopf oben.
 Die Erstellung kann bei größerer Schüleranzahl einige Sekunden dauern. Anschließend wird rückgemeldet, ob die Erstellung erfolgreich war oder bei welchen Schülern Fehler aufgetreten sind. Deren Daten (insb. Benutzername) sollten dann nochmals überprüft werden und anschließend kann man erneut versuchen, sie anzulegen.
 
 ## Benutzer bearbeiten
-Bei **jedem** bereits existierenden Benutzer können in der Tabellenansicht der Name, der Benutzername und das Passwort geändert werden. Außerdem kann jeder Benutzer gelöscht werden (die Löschung ist immer dauerhaft und beinhaltet die Löschung aller privaten Daten).
+Bei **jedem** bereits existierenden Benutzer können in der Tabellenansicht der Name, der Benutzername und das Passwort geändert werden. Außerdem kann jeder Benutzer gelöscht werden (die Löschung ist immer dauerhaft und beinhaltet die Löschung aller privaten Daten / Projekte).
 **Schüler** können außerdem jederzeit einem Kurs zugewiesen oder aus einem Kurs entfernt werden.
 Lehrer können keinem Kurs zugewiesen werden - deren Zuordnung zu einem Kurs ergibt sich automatisch aus der Zuoordnung ihrer Aufgabe an einen bestimmten Kurs.
+
+## Kurse bearbeiten
+Kurse können jederzeit umbenannt oder gelöscht werden. Sie werden oben in der Benutzerverwaltung angezeigt.
+
+---
+
+Anschließend empfiehlt es sich, zurück auf **Home** zu welchseln und dort ein **neues, leeres Projekt** anzulegen. Im darauffolgenden Fenster muss man den Titel/Namen des neuen Projekts angeben. Die Projektbeschreibung kann leer gelassen werden. Beide Angaben können später jederzeit geändert werden.
+
+Nach der erfolgreichen Erstellung des Projekts landet man automatisch in der IDE.
+
+-> Weiter mit der [[IDE|ide-de]]
