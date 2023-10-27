@@ -30,4 +30,4 @@ If the task has been successfully created, it can be found in "Home" for both th
 
 To exit the IDE, click on the top right and you will be redirected to "Home".
 
-Next, we will switch to the [[perspective of a student|Students-view-(en)]].```
+Next, we will switch to the [[perspective of a student|Students-view-(en)]].
