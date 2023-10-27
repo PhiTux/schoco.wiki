@@ -26,7 +26,7 @@ Erst sobald die Aufgabe fix und fertig ist, sodass die Schüler/innen direkt mit
 
 Im sich öffnenden Fenster wird erklärt, wie Aufgaben funktionieren. Lies dir die Erklärung aufmerksam durch!
 
-Dort müssen drei Dinge getan werden:
+Dort müssen drei Dinge getan werden (keine Sorge, all diese Einstellungen können später noch geändert werden):
 1. Wähle den Kurs, an den die Aufgabe gestellt wird. Alle Schüler/innen dieses Kurses werden die Aufgabe sofort sehen, sobald sie sich einloggen.
 2. Wähle die Abgabefrist. Diese ist dazu gedacht, dass die Schüler/innen bis zu diesem Zeitpunkt Zeit haben, die Aufgabe zu bearbeiten. Nach Ablauf der Zeit ändert sich allerdings aktuell <ins>noch nichts</ins> an dem Projekt. Es gibt also aktuell noch keinerlei programmierte Einschränkung die sich aus dem Ablauf der Frist ergibt. Die Abgabefrist dient also aktuell lediglich als "Orientierung" für die Schüler/innen, ab wann die Lehrkraft mit der Korrektur oder Kontrolle beginnen kann.
 3. Setze eine vernüftige (möglichst kurze) Rechenzeit. 

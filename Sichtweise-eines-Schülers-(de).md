@@ -12,6 +12,6 @@ Nochmals der wichtige Hinweis, dass Schüler die Einstiegsklasse nicht bearbeite
 
 Schüler können beliebig oft Kompilieren, Ausführen und Testen. Bei jedem Klick auf einen der Knöpfe wird gespeichert, dass diejenige Aktion ausgeführt wurde. Als Lehrkraft sieht man dann jederzeit, welcher Schüler wie häufig kompiliert, ausgeführt und getestet hat.
 
-Es gibt keinen Knopf, um die Aufgabe explizit abzugeben oder einzureichen. Lehrkräfte können jederzeit den jeweils aktuellsten Stand der Schülerlösung einsehen. Ebenso sehen Lehrkräfte immer das **neueste Resultat der Tests**. Das Drücken des Test-Knopfs kann insofern als Abgabe interpretiert werden. Schüler sollten dazu angehalten werden, die Tests unbedingt zu nutzen!
+Es gibt keinen Knopf, um die Aufgabe explizit abzugeben oder einzureichen. Lehrkräfte können jederzeit den jeweils aktuellsten Stand der Schülerlösung einsehen. Ebenso sehen Lehrkräfte immer das **neueste Resultat der Tests**. Das Drücken des Test-Knopfs kann insofern als Abgabe interpretiert werden. Schüler sollten dazu angehalten werden, die Tests regelmäßig zu nutzen!
 
 Nun gehen wir zurück in die Ansicht als Lehrkraft zur [[Kontolle der Aufgaben|Aufgaben-Kontrolle-(de)]]
