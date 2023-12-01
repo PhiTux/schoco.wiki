@@ -6,6 +6,7 @@
 - [[IDE|IDE-(en)]]
 - [[Student's View|Students-view-(en)]]
 - [[Assignment control as teacher|Assignment-control-as-teacher-(en)]]
+- [[Create JUnit-Tests|Create-JUnit-Tests-(en)]]
 
 🇩🇪 German
 - [[Login|Login-(de)]]
