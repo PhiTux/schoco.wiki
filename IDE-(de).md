@@ -20,7 +20,7 @@ Sie ist dafür da, den Schüler/innen eine Beschreibung der Aufgabe zu geben. Si
 
 ## Erstellen einer Aufgabe
 
-Nutze die JUnit-Tests in der Datei `Tests.java`, um dort alle automatischen Testfälle für die Methoden abzudecken. Es empfiehlt sich, die Aufgaben für die Schüler/innen so zu stellen, dass ein Methodengerüst bereits definiert ist und nur noch der Methodenrumpf implementiert werden muss. Anschließend kann man mit JUnit die Methoden-Ausgabe für beliebig viele Parameter testen. Denke bei der Prüfung insbesondere an **Rand-/Sonderfälle** (leerer String, leeres Array, negative Zahlen, etc.).
+Nutze die JUnit-Tests in der Datei `Tests.java`, um dort alle automatischen Testfälle für die Methoden abzudecken (siehe [[JUnit-Tests anlegen|JUnit-Tests-anlegen-(de)]]). Es empfiehlt sich, die Aufgaben für die Schüler/innen so zu stellen, dass ein Methodengerüst bereits definiert ist und nur noch der Methodenrumpf implementiert werden muss. Anschließend kann man mit JUnit die Methoden-Ausgabe für beliebig viele Parameter testen. Denke bei der Prüfung insbesondere an **Rand-/Sonderfälle** (leerer String, leeres Array, negative Zahlen, etc.).
 
 Erst sobald die Aufgabe fix und fertig ist, sodass die Schüler/innen direkt mit der Bearbeitung beginnen könnten, klickt man oben auf "Aufgabe erstellen".
 

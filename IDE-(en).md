@@ -15,7 +15,7 @@ The project description is located in the bottom left corner. It is also visible
 It is there to give the students a description of the assignment. It can be changed at any time.
 
 ## Creating an assignment
-Use the JUnit tests in the file `Tests.java` to cover all automatic test cases for the methods. It is recommended to structure the tasks for the students in such a way that a method skeleton is already defined and only the method body needs to be implemented. Then, JUnit can be used to test the method output for any number of parameters. When checking, pay particular attention to **edge/special cases** (empty string, empty array, negative numbers, etc.).
+Use the JUnit tests in the file `Tests.java` to cover all automatic test cases for the methods (see [[Create JUnit-Tests|Create-JUnit-Tests-(en)]]). It is recommended to structure the tasks for the students in such a way that a method skeleton is already defined and only the method body needs to be implemented. Then, JUnit can be used to test the method output for any number of parameters. When checking, pay particular attention to **edge/special cases** (empty string, empty array, negative numbers, etc.).
 
 Only when the assignment is complete and ready for the students to start working on it, click on "Create assignment" at the top.
 
